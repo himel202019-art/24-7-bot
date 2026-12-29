@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloud",
+    "username": "itsre4lme",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "naogaonmc2k.mcsh.gg",
+    "ip": "crazycrew.mcsh.gg",
     "port": 25565,
     "version": "1.20.1",
     "try-creative": false
